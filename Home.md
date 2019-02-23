@@ -1,0 +1,14 @@
+# Pencil Wiki
+
+Here you can find every bit of information on how to use Pencil and it's features.
+
+## Shortcuts
+* Getting Started
+* Selections
+* Operations
+* Generation
+* Extra
+
+If you have any questions, please send a message to polypenguin.studios@gmail.com
+
+
