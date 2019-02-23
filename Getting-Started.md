@@ -20,6 +20,8 @@ To install Pencil, please follow these steps:
 ### Startup Guide
 When Pencil is installed on your server, you have only one choice to
 enjoy the features of this plugin. By executing the following command
+
 `/pencil menu`
+
 you will be given a Menu item. Once the menu item has been clicked it will open 
 the main Pencil menu.
