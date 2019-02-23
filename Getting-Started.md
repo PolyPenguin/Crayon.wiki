@@ -7,6 +7,7 @@ Here we will take a look at how to get started with Pencil.
 
 ### Installation
 To install Pencil, please follow these steps:
+
     * Download Pencil from SpigotMC (Link below)
     * Stop your Minecraft server and complete this checklist:
         1. My server is running 1.13
