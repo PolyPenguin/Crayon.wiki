@@ -4,7 +4,7 @@ Here you can find every bit of information on how to use Pencil and it's feature
 
 ## Shortcuts
 * [Getting Started](https://github.com/PolyPenguin/Crayon/wiki/Getting-Started)
-* Selections
+* [Selections](https://github.com/PolyPenguin/Crayon/wiki/Selections)
 * Operations
 * Generation
 * Extra
