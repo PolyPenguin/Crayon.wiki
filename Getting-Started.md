@@ -32,3 +32,4 @@ the main Pencil menu.
 * The stone-like head will open the Position Selection menu (see [Selections](https://github.com/PolyPenguin/Crayon/wiki/Selections))
 * The stick will open the Player Modes menu (see [Modes](https://github.com/PolyPenguin/Crayon/wiki/Modes))
 * The map will open the Utilities menu (see [Extra](https://github.com/PolyPenguin/Crayon/wiki/Extra))
+* The barrier will close the menu (This is the case for every Pencil menu)
