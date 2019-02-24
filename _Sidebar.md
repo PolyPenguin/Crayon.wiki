@@ -3,4 +3,5 @@
 * Selections
 * Operations
 * Generation
+* Modes
 * Extra
