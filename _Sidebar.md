@@ -4,4 +4,4 @@
 * Operations
 * Generation
 * [Modes](https://github.com/PolyPenguin/Crayon/wiki/Modes)
-* Extra
+* [Extra](https://github.com/PolyPenguin/Crayon/wiki/Extra)
