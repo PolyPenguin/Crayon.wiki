@@ -7,6 +7,7 @@ Here you can find every bit of information on how to use Pencil and it's feature
 * [Selections](https://github.com/PolyPenguin/Crayon/wiki/Selections)
 * Operations
 * Generation
+* [Modes](https://github.com/PolyPenguin/Crayon/wiki/Modes)
 * Extra
 
 If you have any questions, please send a message to polypenguin.studios@gmail.com
