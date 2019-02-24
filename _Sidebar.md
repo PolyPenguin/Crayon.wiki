@@ -1,5 +1,5 @@
 # Shortcuts
-* [Getting Started](https://github.com/PolyPenguin/Crayon/wiki/Getting_Started)
+* [Getting Started](https://github.com/PolyPenguin/Crayon/wiki/Getting-Started)
 * [Selections](https://github.com/PolyPenguin/Crayon/wiki/Selections)
 * Operations
 * Generation
